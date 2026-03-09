@@ -4,7 +4,8 @@ import './App.css'
 function App() {
   return (
     <>
-      <h1>Hello World</h1>
+      <h1>Selamat Datang</h1>
+      <h2>Abang awak</h2>
     </>
   )
 }
